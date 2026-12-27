@@ -65,6 +65,7 @@ I’m organizing a series of practical labs around the [AI Engineering from Scra
 | Lab | Concepts | Evidence |
 | --- | --- | --- |
 | [Ticket Urgency Lab](https://github.com/atomicsyed-99/ticket-urgency-lab) | TF-IDF, logistic regression, gradient descent, model evaluation | [Concept notes](https://github.com/atomicsyed-99/ticket-urgency-lab/blob/main/docs/concepts.md) · [Tests](https://github.com/atomicsyed-99/ticket-urgency-lab/tree/main/tests) |
+| [Neural Decision Boundary Lab](https://github.com/atomicsyed-99/neural-decision-boundary-lab) | Forward pass, activations, backpropagation, stable BCE, SGD and momentum | [Concept notes](https://github.com/atomicsyed-99/neural-decision-boundary-lab/blob/main/docs/concepts.md) · [Tests](https://github.com/atomicsyed-99/neural-decision-boundary-lab/tree/main/tests) |
 
 ## Portfolio systems
 
