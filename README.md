@@ -67,6 +67,7 @@ I’m organizing a series of practical labs around the [AI Engineering from Scra
 | [Ticket Urgency Lab](https://github.com/atomicsyed-99/ticket-urgency-lab) | TF-IDF, logistic regression, gradient descent, model evaluation | [Concept notes](https://github.com/atomicsyed-99/ticket-urgency-lab/blob/main/docs/concepts.md) · [Tests](https://github.com/atomicsyed-99/ticket-urgency-lab/tree/main/tests) |
 | [Neural Decision Boundary Lab](https://github.com/atomicsyed-99/neural-decision-boundary-lab) | Forward pass, activations, backpropagation, stable BCE, SGD and momentum | [Concept notes](https://github.com/atomicsyed-99/neural-decision-boundary-lab/blob/main/docs/concepts.md) · [Tests](https://github.com/atomicsyed-99/neural-decision-boundary-lab/tree/main/tests) |
 | [Catalog Focus Lab](https://github.com/atomicsyed-99/catalog-focus-lab) | Image fundamentals, convolution, sharpness metrics, held-out and stress testing | [Concept notes](https://github.com/atomicsyed-99/catalog-focus-lab/blob/main/docs/concepts.md) · [Tests](https://github.com/atomicsyed-99/catalog-focus-lab/tree/main/tests) |
+| [Acoustic Event Lab](https://github.com/atomicsyed-99/acoustic-event-lab) | Fourier transform, spectrograms, mel features, kNN and stress evaluation | [Concept notes](https://github.com/atomicsyed-99/acoustic-event-lab/blob/main/docs/concepts.md) · [Tests](https://github.com/atomicsyed-99/acoustic-event-lab/tree/main/tests) |
 
 ## Portfolio systems
 
