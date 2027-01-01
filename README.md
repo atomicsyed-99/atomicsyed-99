@@ -70,6 +70,7 @@ I’m organizing a series of practical labs around the [AI Engineering from Scra
 | [Acoustic Event Lab](https://github.com/atomicsyed-99/acoustic-event-lab) | Fourier transform, spectrograms, mel features, kNN and stress evaluation | [Concept notes](https://github.com/atomicsyed-99/acoustic-event-lab/blob/main/docs/concepts.md) · [Tests](https://github.com/atomicsyed-99/acoustic-event-lab/tree/main/tests) |
 | [Subword Tokenizer Lab](https://github.com/atomicsyed-99/subword-tokenizer-lab) | Byte-level BPE, vocabulary trade-offs, Unicode round trips, distribution shift | [Concept notes](https://github.com/atomicsyed-99/subword-tokenizer-lab/blob/main/docs/concepts.md) · [Tests](https://github.com/atomicsyed-99/subword-tokenizer-lab/tree/main/tests) |
 | [Attention Inspector Lab](https://github.com/atomicsyed-99/attention-inspector-lab) | Scaled dot-product attention, multi-head projections, causal masking, position encoding | [Concept notes](https://github.com/atomicsyed-99/attention-inspector-lab/blob/main/docs/concepts.md) · [Tests](https://github.com/atomicsyed-99/attention-inspector-lab/blob/main/test_attention.py) |
+| [Tiny Diffusion Lab](https://github.com/atomicsyed-99/tiny-diffusion-lab) | Gaussian diffusion, time-conditioned noise prediction, reverse sampling, distribution evaluation | [Concept notes](https://github.com/atomicsyed-99/tiny-diffusion-lab/blob/main/docs/concepts.md) · [Tests](https://github.com/atomicsyed-99/tiny-diffusion-lab/blob/main/test_diffusion.py) |
 
 ## Portfolio systems
 
