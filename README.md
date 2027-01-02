@@ -71,6 +71,7 @@ I’m organizing a series of practical labs around the [AI Engineering from Scra
 | [Subword Tokenizer Lab](https://github.com/atomicsyed-99/subword-tokenizer-lab) | Byte-level BPE, vocabulary trade-offs, Unicode round trips, distribution shift | [Concept notes](https://github.com/atomicsyed-99/subword-tokenizer-lab/blob/main/docs/concepts.md) · [Tests](https://github.com/atomicsyed-99/subword-tokenizer-lab/tree/main/tests) |
 | [Attention Inspector Lab](https://github.com/atomicsyed-99/attention-inspector-lab) | Scaled dot-product attention, multi-head projections, causal masking, position encoding | [Concept notes](https://github.com/atomicsyed-99/attention-inspector-lab/blob/main/docs/concepts.md) · [Tests](https://github.com/atomicsyed-99/attention-inspector-lab/blob/main/test_attention.py) |
 | [Tiny Diffusion Lab](https://github.com/atomicsyed-99/tiny-diffusion-lab) | Gaussian diffusion, time-conditioned noise prediction, reverse sampling, distribution evaluation | [Concept notes](https://github.com/atomicsyed-99/tiny-diffusion-lab/blob/main/docs/concepts.md) · [Tests](https://github.com/atomicsyed-99/tiny-diffusion-lab/blob/main/test_diffusion.py) |
+| [Gridworld Policy Lab](https://github.com/atomicsyed-99/gridworld-policy-lab) | MDPs, value iteration, tabular Q-learning, stochastic policy evaluation | [Concept notes](https://github.com/atomicsyed-99/gridworld-policy-lab/blob/main/docs/concepts.md) · [Tests](https://github.com/atomicsyed-99/gridworld-policy-lab/actions) |
 
 ## Portfolio systems
 
